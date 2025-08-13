@@ -1,0 +1,57 @@
+# Node
+node_modules/
+
+# Yarn
+.yarn/
+.yarnrc.yml
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build
+/dist/
+/dist-types/
+/backstage/dist/
+/backstage/dist-types/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.pid
+docker-compose.override.yml
+
+# Backstage
+/backstage/packages/app/public/*.map
+/backstage/packages/app/public/*.gz
+/backstage/packages/app/public/*.br
+
+# Misc
+.env
+.env.local
+.env.production
+.env.development
+
+# Test
+coverage/
+/backstage/packages/app/e2e-tests/.cache/
+
+# Others
+*.tsbuildinfo
+
+# Ignore generated files
+/backstage/packages/app/public/*.svg
+/backstage/packages/app/public/*.png
+/backstage/packages/app/public/*.ico
+
+# Ignore database
+/backstage/postgres-data/
